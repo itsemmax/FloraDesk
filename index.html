@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FloraDesk</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header class = "text-white bg-green-900 p-4 flex justify-between md:px-50">
+        <a href="index.html" class = "font-bold text-2xl">
+            <i class="fa-solid fa-leaf"></i>
+            FloraDesk
+        </a>
+        <nav class = "hidden md:block">
+            <div class = "flex gap-5">
+            <a href="index.html" class = "p-2 bg-green-700 hover:bg-green-800 rounded-lg">
+                <i class="fa-solid fa-house mr-2"></i>
+                Tableau de bord
+            </a>
+            <a href="inventaire.html" class = "p-2 hover:bg-green-800 rounded-lg">
+                <i class="fa-solid fa-seedling mr-2"></i>
+                Inventaire
+            </a>
+            </div>
+        </nav>
+        <button id="btn-menu" type="button" class="md:hidden text-2xl">
+            <i id="icone-menu" class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+    <main class="p-6 md:px-50 bg-gray-100">
+        <section>
+            <h1 class = "text-4xl font font-bold">Vue d'ensemble</h1>
+            <p class="text-gray-500 mt-2">Bienvenue dans votre espace de gestion.</p>
+        </section>
+        <section class = "grid grid-cols-1 md:grid-cols-3 gap-4 mt-5">
+            <article class = "flex flex-col bg-white p-5 border rounded-lg border-white">
+                <div class = "flex justify-between">
+                    <h2 class = "flex text-gray-500 font-bold text-[17px] items-center">Références</h2>
+                    <div class = "bg-green-100 text-green-900 rounded-lg p-3">
+                    <i class="fa-solid fa-seedling text-3xl"></i>
+                    </div>
+                </div>
+                <p class="font-bold text-3xl">24</p>
+                <p class="text-gray-500 border-t mt-5 py-5 border-gray-300">Références dans l'inventaire</p>
+            </article>
+            <article class = "flex flex-col bg-white p-5 border rounded-lg border-white">
+                <div class = "flex justify-between">
+                    <h2 class = "flex text-gray-500 font-bold text-[17px] items-center">Plantes en stock</h2>
+                    <div class = "bg-green-100 text-green-900 rounded-lg p-3">
+                    <i class="fa-solid fa-layer-group text-2xl"></i>
+                    </div>
+                </div>
+                <p class="font-bold text-3xl">186</p>
+                <p class="text-gray-500 border-t mt-5 py-5 border-gray-300">Quantité totale disponible</p>
+            </article>
+            <article class = "flex flex-col bg-white p-5 border rounded-lg border-white">
+                <div class = "flex justify-between">
+                    <h2 class = "flex text-gray-500 font-bold text-[17px] items-center">Valeur du stock</h2>
+                    <div class = "bg-green-100 text-green-900 rounded-lg p-3">
+                    <i class="fa-solid fa-coins text-2xl"></i>
+                    </div>
+                </div>
+                <p class="font-bold text-3xl">4560 DH</p>
+                <p class="text-gray-500 border-t mt-5 py-5 border-gray-300">Valeur totale de l'inventaire</p>
+            </article>
+        </section>
+        <section class = "flex flex-col gap-5 mt-10">
+            <div class="flex justify-between">
+            <h2 class="text-2xl font-bold">Météo agricole</h2>
+            <div>
+                <i class="fa-solid fa-location-dot text-gray-500"></i>
+                <input type="text" id="ville" list="villes" class = "border border-gray-400 rounded-lg px-2" placeholder="Rechercher une ville...">
+                <datalist id="villes">
+                    <option value ="Youssoufia">Youssoufia</option>
+                    <option value = "Safi">Safi</option>
+                </datalist>
+            </div>
+            </div>
+            <div class="bg-white rounded-xl p-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="flex items-center justify-center gap-4">
+                        <i id="icone-meteo" class="fa-solid fa-cloud-sun text-5xl text-gray-500"></i>
+                        <div>
+                            <p class="text-4xl font-bold">22 °C</p>
+                            <p class="text-[17px] text-gray-500 mt-2">Partiellement nuageux</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center justify-center gap-2">
+                        <i class="fa-solid fa-wind text-gray-500 text-xl"></i>
+                        <p class="text-xl font-semibold">15 km/h</p>
+                        <p class="text-[17px] text-gray-500">Vent</p>
+                    </div>
+                    <div class="flex flex-col items-center justify-center gap-2">
+                        <i class="fa-solid fa-droplet text-gray-500 text-xl"></i>
+                        <p class="text-xl font-semibold">0 mm</p>
+                        <p class="text-[17px] text-gray-500">Précipitations</p>
+                    </div>
+                </div>
+                <div class="border-t border-gray-200 mt-6 pt-5 flex items-center gap-3">
+                    <i class="fa-solid fa-seedling text-green-800 text-xl"></i>
+                    <div>
+                        <h3 class="font-semibold text-green-800">Conseil du jour</h3>
+                        <p id="conseil-meteo" class="text-[17px] text-gray-500 mt-1">Conditions favorables. Arrosez modérément vos plantes.</p>
+                    </div>
+                </div>
+                <p id="message-chargement-meteo" role="status" class="hidden text-gray-500 text-sm mt-4">Chargement de la météo...</p>
+                <p id="erreur-meteo" role="alert" class="hidden text-red-600 text-sm mt-4"></p>
+            </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
