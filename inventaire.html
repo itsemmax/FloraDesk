@@ -111,7 +111,7 @@
     </footer>
     <dialog id="modal-plante" class="w-[95%] max-w-3xl m-auto p-5 rounded-xl backdrop:backdrop-blur-sm backdrop:bg-[#244D3D]/50 bg-white text-[#244D3D]">
         <div class="flex justify-between border-b border-[#C4D7C5] p-4">
-            <h2 class="text-3xl font-bold">Ajouter une plante</h2>
+            <h2 id = "form_header" class="text-3xl font-bold">Ajouter une plante</h2>
             <button id="close-modal" >
                 <i class="fa-solid fa-xmark"></i>
             </button>
@@ -119,12 +119,12 @@
         <form id="form-plante" class="grid grid-cols-1 md:grid-cols-2 gap-3 m-3" novalidate>
             <label>
                 Nom commun *
-                <input id = "nom" type="text" name ="nom" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
+                <input id = "nom" type="text" name ="nom" placeholder="Saisir le nom de la plante" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
                 <span id="erreur-nom" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 nom scientifique
-                <input id = "nom_scientifique" type="text" name ="nom_scientifique" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
+                <input id = "nom_scientifique" type="text" name ="nom_scientifique" placeholder="Saisir le nom scientifique" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
                 <span id="erreur-nom-scientifique" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
@@ -152,17 +152,17 @@
             </label>
             <label>
                 Prix unitaire (DH) *
-                <input id="prix" type="number" name ="prix" min="0" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
+                <input id="prix" type="number" name ="prix" min="0" placeholder="Saisir le prix en DH" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
                 <span id="erreur-prix" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 Quantité en stock *
-                <input id ="quantite" type="number" name ="quantite" min="0" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
+                <input id ="quantite" type="number" name ="quantite" min="0" placeholder="Saisir la quantité" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
                 <span id="erreur-quantite" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label class="md:col-span-2">
                 URL de l'image
-                <input id="image" type="url" name ="image" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
+                <input id="image" type="url" name ="image" placeholder="https://exemple.com/plante.jpg" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
                 <span id="erreur-image" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <div class="md:col-span-2 flex lg:justify-end gap-4 mt-4">

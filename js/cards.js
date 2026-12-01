@@ -1,6 +1,23 @@
 const liste_plantes = document.querySelector("#liste-plantes");
 const nombre_plantes = document.querySelector("#nombre-plantes");
 const etat_vide = document.querySelector("#etat-vide");
+const modal_plante = document.querySelector("#modal-plante");
+const nom = document.querySelector("#nom");
+const nom_scientifique = document.querySelector("#nom_scientifique");
+const categorie = document.querySelector("#categorie");
+const exposition = document.querySelector("#exposition");
+const prix = document.querySelector("#prix");
+const quantite = document.querySelector("#quantite");
+const image = document.querySelector("#image");
+const submit_btn = document.querySelector("#submit_btn");
+const form_header = document.querySelector("#form_header");
+
+
+export let plante_mod_id = null;
+
+export function reset_mod_id(){
+    plante_mod_id = null;
+}
 
 export function afficher_plantes(plantes) {
     liste_plantes.innerHTML = "";
@@ -15,7 +32,7 @@ export function afficher_plantes(plantes) {
 
     plantes.forEach((plante) => {
         let article = document.createElement("article");
-        article.className = "bg-white rounded-xl overflow-hidden";
+        article.className = "bg-white rounded-xl";
 
         let img = document.createElement("img");
         img.src = plante.image || "./assets/images/placeholder.jpg";
@@ -74,7 +91,7 @@ export function afficher_plantes(plantes) {
         let p4 = document.createElement("p");
         p4.className = "text-[#487B65] text-sm";
         if (plante.quantity <= 5) {
-            p4.className = "text-red-600 text-sm font-medium";
+            p4.className = "text-red-600 text-sm font-semibold";
         }
         p4.textContent = `Stock : ${plante.quantity}`;
 
@@ -89,7 +106,20 @@ export function afficher_plantes(plantes) {
         let i2 = document.createElement("i");
         i2.className = "fa-solid fa-pen mr-2";
         button1.append(i2, "Modifier");
-
+        button1.addEventListener("click",()=>{
+            nom.value = plante.name;
+            nom_scientifique.value = plante.scientificName || "";
+            categorie.value = plante.category;
+            exposition.value = plante.exposition;
+            quantite.value = Number(plante.quantity);
+            prix.value = Number(plante.price);
+            image.value = plante.image || "";
+            
+            plante_mod_id = plante.id;
+            form_header.textContent = "Modifier une plante";
+            submit_btn.textContent = "modifier la plante";
+            modal_plante.showModal();
+        })
         let button2 = document.createElement("button");
         button2.type = "button";
         button2.className = "btn-supprimer bg-red-50 text-red-600 px-4 py-2 rounded-lg";

@@ -1,3 +1,5 @@
+import {reset_mod_id} from "./cards.js"
+
 const modal_plante = document.querySelector("#modal-plante");
 const close_modal = document.querySelector("#close-modal");
 const cancel_modal = document.querySelector("#cancel-modal");
@@ -10,6 +12,8 @@ const erreur_exposition = document.querySelector("#erreur-exposition");
 const erreur_prix = document.querySelector("#erreur-prix");
 const erreur_quantite = document.querySelector("#erreur-quantite");
 const erreur_image = document.querySelector("#erreur-image");
+const form_header = document.querySelector("#form_header");
+const submit_btn = document.querySelector("#submit_btn");
 
 btn_ajouter.addEventListener("click",()=>{
     erreur_nom.classList.add("hidden");
@@ -23,8 +27,14 @@ btn_ajouter.addEventListener("click",()=>{
     modal_plante.showModal();
 })
 close_modal.addEventListener("click",()=>{
+    reset_mod_id();
+    form_header.textContent = "Ajouter une plante";
+    submit_btn.textContent = "Ajouter la plante";
     modal_plante.close();
 })
 cancel_modal.addEventListener("click",()=>{
+    reset_mod_id();
+    form_header.textContent = "Ajouter une plante";
+    submit_btn.textContent = "Ajouter la plante";
     modal_plante.close();
 })
