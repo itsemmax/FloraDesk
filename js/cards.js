@@ -29,7 +29,7 @@ export function afficher_plantes(plantes) {
         div2.className = "flex flex-wrap items-center justify-between gap-2";
 
         let span1 = document.createElement("span");
-        span1.className = "bg-green-100 text-green-800 text-xs rounded-full px-3 py-1";
+        span1.className = "bg-[#C4D7C5] text-[#244D3D] text-xs rounded-full px-3 py-1";
         span1.textContent = plante.category;
 
         div2.append(span1);
@@ -42,15 +42,15 @@ export function afficher_plantes(plantes) {
         }
 
         let h2 = document.createElement("h2");
-        h2.className = "text-xl font-bold mt-3";
+        h2.className = "text-xl font-bold mt-3 text-[#244D3D]";
         h2.textContent = plante.name;
 
         let p1 = document.createElement("p");
-        p1.className = "text-gray-500  text-sm mt-1";
+        p1.className = "text-[#487B65]  text-sm mt-1";
         p1.textContent = plante.scientificName || "Non renseigné";
 
         let p2 = document.createElement("p");
-        p2.className = "text-gray-600 text-sm mt-3";
+        p2.className = "text-[#487B65] text-sm mt-3";
 
         let i1 = document.createElement("i");
 
@@ -65,14 +65,14 @@ export function afficher_plantes(plantes) {
         p2.append(i1, plante.exposition);
 
         let div3 = document.createElement("div");
-        div3.className = "flex items-center justify-between border-t border-gray-200 mt-4 pt-4";
+        div3.className = "flex items-center justify-between border-t border-[#C4D7C5] mt-4 pt-4";
 
         let p3 = document.createElement("p");
-        p3.className = "text-green-800 text-2xl font-bold";
+        p3.className = "text-[#244D3D] text-2xl font-bold";
         p3.textContent = `${plante.price} DH`;
 
         let p4 = document.createElement("p");
-        p4.className = "text-gray-600 text-sm";
+        p4.className = "text-[#487B65] text-sm";
         if (plante.quantity <= 5) {
             p4.className = "text-red-600 text-sm font-medium";
         }
@@ -85,7 +85,7 @@ export function afficher_plantes(plantes) {
 
         let button1 = document.createElement("button");
         button1.type = "button";
-        button1.className = "flex-1 text-center bg-green-50 text-green-800 rounded-lg py-2";
+        button1.className = "flex-1 text-center bg-[#C4D7C5] text-[#244D3D] rounded-lg py-2";
         let i2 = document.createElement("i");
         i2.className = "fa-solid fa-pen mr-2";
         button1.append(i2, "Modifier");

@@ -11,8 +11,8 @@
     <script type = "module" src="./js/form.js"></script>
     <script type = "module" src="./js/main.js"></script>
 </head>
-<body class="bg-stone-100 text-gray-900 min-h-screen">
-    <header class = "text-white bg-green-900 p-4 flex justify-between md:px-8 lg:px-50 flex-wrap items-center">
+<body class="bg-[#F7F6F0] text-[#244D3D] min-h-screen">
+    <header class = "text-white bg-[#244D3D] p-4 flex justify-between md:px-8 lg:px-50 flex-wrap items-center">
         <a href="index.html" class = "font-bold text-2xl">
             <i class="fa-solid fa-leaf"></i>
             FloraDesk
@@ -22,24 +22,24 @@
         </button>
         <nav id="nav-bar"class = "hidden mt-3 md:mt-0 md:block w-full md:w-auto">
             <div class = "flex flex-col md:flex-row gap-5">
-            <a href="index.html" class = "p-2 hover:bg-green-800 rounded-lg">
+            <a href="index.html" class = "p-2 hover:bg-[#487B65] rounded-lg">
                 <i class="fa-solid fa-house mr-2"></i>
                 Tableau de bord
             </a>
-            <a href="inventaire.html" class = "p-2 bg-green-700 hover:bg-green-800 rounded-lg">
+            <a href="inventaire.html" class = "p-2 bg-[#C4D7C5] text-[#244D3D] hover:bg-[#E5D6BE] rounded-lg">
                 <i class="fa-solid fa-seedling mr-2"></i>
                 Inventaire
             </a>
             </div>
         </nav>
     </header>
-    <main class="p-6 bg-gray-100 md:px-8 lg:px-50">
+    <main class="p-6 bg-[#F7F6F0] md:px-8 lg:px-50">
         <section class="flex flex-col md:flex-row justify-between gap-4 mb-6">
             <div>
                 <h1 class="text-3xl font-bold">Inventaire des plantes</h1>
-                <p class="text-gray-500 mt-2">Consultez et gérez les plantes de votre pépinière.</p>
+                <p class="text-[#487B65] mt-2">Consultez et gérez les plantes de votre pépinière.</p>
             </div>
-            <button type="button" id="btn-ajouter" class="bg-green-800 text-white px-5 py-3 rounded-lg hover:bg-green-900">
+            <button type="button" id="btn-ajouter" class="bg-[#487B65] text-white px-5 py-3 rounded-lg hover:bg-[#244D3D]">
                 <i class="fa-solid fa-plus mr-2"></i>
                 Ajouter une plante
             </button>
@@ -48,11 +48,11 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
                 <div>
                     <label for="recherche" class="block text-sm font-medium mb-2">Rechercher</label>
-                        <input type="search" id="recherche" placeholder="Rechercher une plante..." class="w-full py-2 border border-gray-300 rounded-lg px-3">
+                        <input type="search" id="recherche" placeholder="Rechercher une plante..." class="w-full py-2 border border-[#C4D7C5] rounded-lg px-3">
                 </div>
                 <div>
                     <label for="filtre-categorie" class="block text-sm font-medium mb-2">Catégorie</label>
-                    <select id="filtre-categorie" class="w-full border border-gray-300 rounded-lg p-2 bg-white">
+                    <select id="filtre-categorie" class="w-full border border-[#C4D7C5] rounded-lg p-2 bg-white">
                         <option value="">Toutes les catégories</option>
                         <option value="Aromatique">Aromatique</option>
                         <option value="Intérieur">Intérieur</option>
@@ -64,7 +64,7 @@
                 </div>
                 <div>
                     <label for="tri" class="block text-sm font-medium mb-2">Trier par</label>
-                    <select id="tri" class="w-full border border-gray-300 rounded-lg p-2 bg-white">
+                    <select id="tri" class="w-full border border-[#C4D7C5] rounded-lg p-2 bg-white">
                         <option value="">Tri par défaut</option>
                         <option value="nom-asc">Nom (A-Z)</option>
                         <option value="nom-desc">Nom (Z-A)</option>
@@ -74,43 +74,43 @@
                         <option value="quantite-desc">Quantité décroissante</option>
                     </select>
                 </div>
-                <button type="button" id="btn-reinitialiser" class="border border-gray-300 rounded-lg px-4 py-2 hover:bg-gray-100">
+                <button type="button" id="btn-reinitialiser" class="border border-[#C4D7C5] rounded-lg px-4 py-2 hover:bg-[#E5D6BE]">
                     <i class="fa-solid fa-rotate-left mr-2"></i>
                     Réinitialiser
                 </button>
             </div>
         </section>
         <section class="mt-6">
-            <p id="nombre-plantes" class="text-gray-500 text-sm mb-4" aria-live="polite">0 plantes affichées</p>
+            <p id="nombre-plantes" class="text-[#487B65] text-sm mb-4" aria-live="polite">0 plantes affichées</p>
             <div id="liste-plantes" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 
             </div>
             <div id="etat-vide" class="hidden text-center bg-white rounded-xl p-10 mt-5">
-                <i class="fa-solid fa-seedling text-gray-400 text-4xl"></i>
+                <i class="fa-solid fa-seedling text-[#487B65] text-4xl"></i>
                 <h2 class="text-xl font-semibold mt-4">Aucune plante trouvée</h2>
-                <p class="text-gray-500 mt-2">Aucune plante ne correspond à votre recherche.</p>
+                <p class="text-[#487B65] mt-2">Aucune plante ne correspond à votre recherche.</p>
             </div>
-            <p id="message-chargement" class="hidden text-center text-gray-500 py-6">Chargement des plantes...</p>
+            <p id="message-chargement" class="hidden text-center text-[#487B65] py-6">Chargement des plantes...</p>
             <p id="message-erreur" class="hidden bg-red-50 text-red-600 rounded-lg p-4 mt-4">impossible de charger les plantes</p>
         </section>
     </main>
-    <footer class="bg-green-900 text-white p-6 md:px-8 lg:px-50 mt-3">
+    <footer class="bg-[#244D3D] text-white p-6 md:px-8 lg:px-50 mt-3">
         <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p class="text-green-100 text-sm text-center">
+            <p class="text-[#C4D7C5] text-sm text-center">
                 © 2026 FloraDesk. Tous droits réservés.
             </p>
             <div class="flex gap-4">
-                <a href="index.html" class="hover:text-green-300">
+                <a href="index.html" class="hover:text-[#E5D6BE]">
                     Tableau de bord
                 </a>
-                <a href="inventaire.html" class="hover:text-green-300">
+                <a href="inventaire.html" class="hover:text-[#E5D6BE]">
                     Inventaire
                 </a>
             </div>
         </div>
     </footer>
-    <dialog id="modal-plante" class="m-auto p-5 rounded-xl backdrop:backdrop-blur-sm backdrop:bg-black/50">
-        <div class="flex justify-between border-b border-gray-200 p-4">
+    <dialog id="modal-plante" class="m-auto p-5 rounded-xl backdrop:backdrop-blur-sm backdrop:bg-[#244D3D]/50 bg-white text-[#244D3D]">
+        <div class="flex justify-between border-b border-[#C4D7C5] p-4">
             <h2 class="text-3xl font-bold">Ajouter une plante</h2>
             <button id="close-modal" >
                 <i class="fa-solid fa-xmark"></i>
@@ -119,17 +119,17 @@
         <form id="form-plante" class="grid grid-cols-1 md:grid-cols-2 gap-3 m-3" novalidate>
             <label>
                 Nom commun *
-                <input id = "nom" type="text" name ="nom" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
+                <input id = "nom" type="text" name ="nom" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
                 <span id="erreur-nom" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 nom scientifique
-                <input id = "nom_scientifique" type="text" name ="nom_scientifique" class="w-full border border-gray-300 rounded-lg p-3 mt-2">
+                <input id = "nom_scientifique" type="text" name ="nom_scientifique" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
                 <span id="erreur-nom-scientifique" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 Catégorie *
-                <select id="categorie" name="categorie" required class="w-full border border-gray-300 rounded-lg p-3 mt-2">
+                <select id="categorie" name="categorie" required class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
                     <option value="">Sélectionner une catégorie</option>
                     <option value="Aromatique">Aromatique</option>
                     <option value="Intérieur">Intérieur</option>
@@ -142,7 +142,7 @@
             </label>
             <label>
                 Exposition *
-                <select id="exposition" name="exposition" required class="w-full border border-gray-300 rounded-lg p-3 mt-2">
+                <select id="exposition" name="exposition" required class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
                     <option value="">Sélectionner une exposition</option>
                     <option value="Plein soleil">Plein soleil</option>
                     <option value="Mi-ombre">Mi-ombre</option>
@@ -152,25 +152,24 @@
             </label>
             <label>
                 Prix unitaire (DH) *
-                <input id="prix" type="number" name ="prix" min="0" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
+                <input id="prix" type="number" name ="prix" min="0" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
                 <span id="erreur-prix" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 Quantité en stock *
-                <input id ="quantite" type="number" name ="quantite" min="0" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
+                <input id ="quantite" type="number" name ="quantite" min="0" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
                 <span id="erreur-quantite" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label class="md:col-span-2">
                 URL de l'image
-                <input id="image" type="url" name ="image" class="w-full border border-gray-300 rounded-lg p-3 mt-2">
+                <input id="image" type="url" name ="image" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
                 <span id="erreur-image" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <div class="md:col-span-2 flex lg:justify-end gap-4 mt-4">
-                <button type="button" id="cancel-modal" class="border p-3 border-gray-300 rounded-lg">Annuler</button>
-                <button type="submit" id="submit_btn" class="border p-3 border-gray-300 rounded-lg text-white bg-green-800">Ajouter la plante</button>
+                <button type="button" id="cancel-modal" class="border p-3 border-[#C4D7C5] rounded-lg">Annuler</button>
+                <button type="submit" id="submit_btn" class="border p-3 border-[#487B65] rounded-lg text-white bg-[#487B65]">Ajouter la plante</button>
             </div>
         </form>
     </dialog>
 </body>
 </html>
-

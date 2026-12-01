@@ -11,10 +11,9 @@ const exposition = document.querySelector("#exposition");
 const prix = document.querySelector("#prix");
 const quantite = document.querySelector("#quantite");
 const image = document.querySelector("#image");
-const cancel_modal = document.querySelector("#cancel-modal");
 const modal_plante = document.querySelector("#modal-plante");
 
-let plantes = [];
+export let plantes = [];
 
 if(!localStorage.getItem("plantes")) {
     afficher();
@@ -38,4 +37,22 @@ async function afficher(){
         message_chargement.classList.add("hidden");
     }
 }
+form_plante.addEventListener("submit",(e)=>{
+    e.preventDefault();
+    let plante ={
+        id: crypto.randomUUID(),
+        name: nom.value.trim(),
+        scientificName: nom_scientifique.value.trim(),
+        category: categorie.value,
+        exposition: exposition.value,
+        quantity: Number(quantite.value),
+        price: Number(prix.value),
+        image: image.value || "./assets/images/image.png"
+    }
+    plantes.push(plante);
+    localStorage.setItem("plantes",JSON.stringify(plantes));
+    afficher_plantes(plantes);
+    form_plante.reset();
+    modal_plante.close();
+})
 afficher_plantes(plantes);

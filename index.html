@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -10,8 +11,8 @@
     <script type="module" src="./js/main.js"></script>
     <script type="module" src="./js/menu.js"></script>
 </head>
-<body>
-    <header class = "text-white bg-green-900 p-4 flex justify-between md:px-8 lg:px-50 flex-wrap items-center">
+<body class="bg-[#F7F6F0] text-[#244D3D]">
+    <header class = "text-white bg-[#244D3D] p-4 flex justify-between md:px-8 lg:px-50 flex-wrap items-center">
         <a href="index.html" class = "font-bold text-2xl">
             <i class="fa-solid fa-leaf"></i>
             FloraDesk
@@ -21,52 +22,52 @@
         </button>
         <nav id="nav-bar"class = "hidden mt-3 md:mt-0 md:block w-full md:w-auto">
             <div class = "flex flex-col md:flex-row gap-5">
-            <a href="index.html" class = "p-2 bg-green-700 hover:bg-green-800 rounded-lg">
+            <a href="index.html" class = "p-2 bg-[#C4D7C5] text-[#244D3D] hover:bg-[#E5D6BE] rounded-lg">
                 <i class="fa-solid fa-house mr-2"></i>
                 Tableau de bord
             </a>
-            <a href="inventaire.html" class = "p-2 hover:bg-green-800 rounded-lg">
+            <a href="inventaire.html" class = "p-2 hover:bg-[#487B65] rounded-lg">
                 <i class="fa-solid fa-seedling mr-2"></i>
                 Inventaire
             </a>
             </div>
         </nav>
     </header>
-    <main class="p-6 bg-gray-100 md:px-8 lg:px-50 min-h-screen">
+    <main class="p-6 bg-[#F7F6F0] md:px-8 lg:px-50 min-h-screen">
         <section>
             <h1 class = "text-4xl font-bold">Vue d'ensemble</h1>
-            <p class="text-gray-500 mt-2">Bienvenue dans votre espace de gestion.</p>
+            <p class="text-[#487B65] mt-2">Bienvenue dans votre espace de gestion.</p>
         </section>
         <section class = "grid grid-cols-1 md:grid-cols-3 gap-4 mt-5">
             <article class = "flex flex-col bg-white p-5 border rounded-lg border-white">
                 <div class = "flex justify-between">
-                    <h2 class = "flex text-gray-500 font-bold text-[17px] items-center">Références</h2>
-                    <div class = "bg-green-100 text-green-900 rounded-lg p-3">
+                    <h2 class = "flex text-[#487B65] font-bold text-[17px] items-center">Références</h2>
+                    <div class = "bg-[#C4D7C5] text-[#244D3D] rounded-lg p-3">
                     <i class="fa-solid fa-seedling text-3xl"></i>
                     </div>
                 </div>
                 <p id="total-references" class="font-bold text-3xl">0</p>
-                <p class="text-gray-500 border-t mt-5 py-5 border-gray-300">Références dans l'inventaire</p>
+                <p class="text-[#487B65] border-t mt-5 py-5 border-[#C4D7C5]">Références dans l'inventaire</p>
             </article>
             <article class = "flex flex-col bg-white p-5 border rounded-lg border-white">
                 <div class = "flex justify-between">
-                    <h2 class = "flex text-gray-500 font-bold text-[17px] items-center">Plantes en stock</h2>
-                    <div class = "bg-green-100 text-green-900 rounded-lg p-3">
+                    <h2 class = "flex text-[#487B65] font-bold text-[17px] items-center">Plantes en stock</h2>
+                    <div class = "bg-[#C4D7C5] text-[#244D3D] rounded-lg p-3">
                     <i class="fa-solid fa-layer-group text-2xl"></i>
                     </div>
                 </div>
                 <p id="total-stock" class="font-bold text-3xl">0</p>
-                <p class="text-gray-500 border-t mt-5 py-5 border-gray-300">Quantité totale disponible</p>
+                <p class="text-[#487B65] border-t mt-5 py-5 border-[#C4D7C5]">Quantité totale disponible</p>
             </article>
             <article class = "flex flex-col bg-white p-5 border rounded-lg border-white">
                 <div class = "flex justify-between">
-                    <h2 class = "flex text-gray-500 font-bold text-[17px] items-center">Valeur du stock</h2>
-                    <div class = "bg-green-100 text-green-900 rounded-lg p-3">
+                    <h2 class = "flex text-[#487B65] font-bold text-[17px] items-center">Valeur du stock</h2>
+                    <div class = "bg-[#C4D7C5] text-[#244D3D] rounded-lg p-3">
                     <i class="fa-solid fa-coins text-2xl"></i>
                     </div>
                 </div>
                 <p id="valeur-stock" class="font-bold text-3xl">0 DH</p>
-                <p class="text-gray-500 border-t mt-5 py-5 border-gray-300">Valeur totale de l'inventaire</p>
+                <p class="text-[#487B65] border-t mt-5 py-5 border-[#C4D7C5]">Valeur totale de l'inventaire</p>
             </article>
         </section>
         <section class = "flex flex-col gap-5 mt-10">
@@ -74,7 +75,7 @@
             <div class="bg-white rounded-xl p-6 ">
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div class="md:col-span-3 flex justify-end">
-                        <input type="text" id="ville" list="villes" name="ville" value ="Youssoufia" class = "border border-gray-500 rounded-lg p-2 px-4" placeholder="Rechercher une ville...">
+                        <input type="text" id="ville" list="villes" name="ville" value ="Youssoufia" class = "border border-[#C4D7C5] rounded-lg p-2 px-4" placeholder="Rechercher une ville...">
                         <datalist id="villes">
                             <option value="Agadir">Agadir</option>
                             <option value="Agdz">Agdz</option>
@@ -188,45 +189,45 @@
                         </datalist>
                     </div>
                     <div class="flex items-center justify-center gap-4">
-                        <i id="icone-meteo" class="fa-solid fa-cloud-sun text-5xl text-gray-500"></i>
+                        <i id="icone-meteo" class="fa-solid fa-cloud-sun text-5xl text-[#487B65]"></i>
                         <div>
                             <p id="temperature" class="text-4xl font-bold">0 °C</p>
-                            <p id="description-meteo" class="text-[17px] text-gray-500 mt-2">Partiellement nuageux</p>
+                            <p id="description-meteo" class="text-[17px] text-[#487B65] mt-2">Partiellement nuageux</p>
                         </div>
                     </div>
                     <div class="flex flex-col items-center justify-center gap-2">
-                        <i class="fa-solid fa-wind text-gray-500 text-xl"></i>
+                        <i class="fa-solid fa-wind text-[#487B65] text-xl"></i>
                         <p id="vent" class="text-xl font-semibold">0 km/h</p>
-                        <p class="text-[17px] text-gray-500">Vent</p>
+                        <p class="text-[17px] text-[#487B65]">Vent</p>
                     </div>
                     <div class="flex flex-col items-center justify-center gap-2">
-                        <i class="fa-solid fa-droplet text-gray-500 text-xl"></i>
+                        <i class="fa-solid fa-droplet text-[#487B65] text-xl"></i>
                         <p id="precipitations" class="text-xl font-semibold">0 mm</p>
-                        <p class="text-[17px] text-gray-500">Précipitations</p>
+                        <p class="text-[17px] text-[#487B65]">Précipitations</p>
                     </div>
                 </div>
-                <div class="border-t border-gray-200 mt-6 pt-5 flex items-center gap-3">
-                    <i class="fa-solid fa-seedling text-green-800 text-xl"></i>
+                <div class="border-t border-[#C4D7C5] mt-6 pt-5 flex items-center gap-3">
+                    <i class="fa-solid fa-seedling text-[#244D3D] text-xl"></i>
                     <div>
-                        <h3 class="font-semibold text-green-800">Conseil du jour</h3>
-                        <p id="conseil-meteo" class="text-[17px] text-gray-500 mt-1">Conditions favorables. Arrosez modérément vos plantes.</p>
+                        <h3 class="font-semibold text-[#244D3D]">Conseil du jour</h3>
+                        <p id="conseil-meteo" class="text-[17px] text-[#487B65] mt-1">Conditions favorables. Arrosez modérément vos plantes.</p>
                     </div>
                 </div>
-                <p id="message-chargement-meteo" role="status" class="hidden text-gray-500 text-sm mt-4">Chargement de la météo...</p>
+                <p id="message-chargement-meteo" role="status" class="hidden text-[#487B65] text-sm mt-4">Chargement de la météo...</p>
                 <p id="erreur-meteo" role="alert" class="hidden text-red-600 text-sm mt-4"></p>
             </div>
         </section>
     </main>
-    <footer class="bg-green-900 text-white p-6 md:px-8 lg:px-50 mt-3">
+    <footer class="bg-[#244D3D] text-white p-6 md:px-8 lg:px-50 mt-3">
         <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p class="text-green-100 text-sm text-center">
+            <p class="text-[#C4D7C5] text-sm text-center">
                 © 2026 FloraDesk. Tous droits réservés.
             </p>
             <div class="flex gap-4">
-                <a href="index.html" class="hover:text-green-300">
+                <a href="index.html" class="hover:text-[#E5D6BE]">
                     Tableau de bord
                 </a>
-                <a href="inventaire.html" class="hover:text-green-300">
+                <a href="inventaire.html" class="hover:text-[#E5D6BE]">
                     Inventaire
                 </a>
             </div>
