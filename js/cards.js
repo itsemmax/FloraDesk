@@ -46,7 +46,7 @@ export function afficher_plantes(plantes) {
         h2.textContent = plante.name;
 
         let p1 = document.createElement("p");
-        p1.className = "text-gray-500 italic text-sm mt-1";
+        p1.className = "text-gray-500  text-sm mt-1";
         p1.textContent = plante.scientificName || "Non renseigné";
 
         let p2 = document.createElement("p");
@@ -77,7 +77,6 @@ export function afficher_plantes(plantes) {
             p4.className = "text-red-600 text-sm font-medium";
         }
         p4.textContent = `Stock : ${plante.quantity}`;
-
 
         div3.append(p3, p4);
 

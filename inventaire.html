@@ -12,13 +12,16 @@
     <script type = "module" src="./js/main.js"></script>
 </head>
 <body class="bg-stone-100 text-gray-900 min-h-screen">
-    <header class = "text-white bg-green-900 p-4 flex justify-between md:px-8 lg:px-50">
+    <header class = "text-white bg-green-900 p-4 flex justify-between md:px-8 lg:px-50 flex-wrap items-center">
         <a href="index.html" class = "font-bold text-2xl">
             <i class="fa-solid fa-leaf"></i>
             FloraDesk
         </a>
-        <nav class = "hidden md:block">
-            <div class = "flex gap-5">
+        <button id="btn-menu" type="button" class="md:hidden text-2xl">
+            <i id="icone-menu" class="fa-solid fa-bars"></i>
+        </button>
+        <nav id="nav-bar"class = "hidden mt-3 md:mt-0 md:block w-full md:w-auto">
+            <div class = "flex flex-col md:flex-row gap-5">
             <a href="index.html" class = "p-2 hover:bg-green-800 rounded-lg">
                 <i class="fa-solid fa-house mr-2"></i>
                 Tableau de bord
@@ -29,9 +32,6 @@
             </a>
             </div>
         </nav>
-        <button id="btn-menu" type="button" class="md:hidden text-2xl">
-            <i id="icone-menu" class="fa-solid fa-bars"></i>
-        </button>
     </header>
     <main class="p-6 bg-gray-100 md:px-8 lg:px-50">
         <section class="flex flex-col md:flex-row justify-between gap-4 mb-6">
@@ -91,9 +91,24 @@
                 <p class="text-gray-500 mt-2">Aucune plante ne correspond à votre recherche.</p>
             </div>
             <p id="message-chargement" class="hidden text-center text-gray-500 py-6">Chargement des plantes...</p>
-            <p id="message-erreur" class="hidden bg-red-50 text-red-600 rounded-lg p-4 mt-4"></p>
+            <p id="message-erreur" class="hidden bg-red-50 text-red-600 rounded-lg p-4 mt-4">impossible de charger les plantes</p>
         </section>
     </main>
+    <footer class="bg-green-900 text-white p-6 md:px-8 lg:px-50 mt-3">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-green-100 text-sm text-center">
+                © 2026 FloraDesk. Tous droits réservés.
+            </p>
+            <div class="flex gap-4">
+                <a href="index.html" class="hover:text-green-300">
+                    Tableau de bord
+                </a>
+                <a href="inventaire.html" class="hover:text-green-300">
+                    Inventaire
+                </a>
+            </div>
+        </div>
+    </footer>
     <dialog id="modal-plante" class="m-auto p-5 rounded-xl backdrop:backdrop-blur-sm backdrop:bg-black/50">
         <div class="flex justify-between border-b border-gray-200 p-4">
             <h2 class="text-3xl font-bold">Ajouter une plante</h2>
@@ -108,8 +123,8 @@
                 <span id="erreur-nom" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
-                nom scientifique *
-                <input id = "nom_scientifique" type="text" name ="nom_scientifique" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
+                nom scientifique
+                <input id = "nom_scientifique" type="text" name ="nom_scientifique" class="w-full border border-gray-300 rounded-lg p-3 mt-2">
                 <span id="erreur-nom-scientifique" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
