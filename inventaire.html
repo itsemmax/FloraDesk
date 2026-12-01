@@ -7,12 +7,12 @@
     <title>FloraDesk - Inventaire</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <script src="./js/menu.js" defer></script>
-    <script src="./js/form.js" defer></script>
+    <script type = "module" src="./js/menu.js"></script>
+    <script type = "module" src="./js/form.js"></script>
     <script type = "module" src="./js/main.js"></script>
 </head>
 <body class="bg-stone-100 text-gray-900 min-h-screen">
-    <header class = "text-white bg-green-900 p-4 flex justify-between md:px-50">
+    <header class = "text-white bg-green-900 p-4 flex justify-between md:px-8 lg:px-50">
         <a href="index.html" class = "font-bold text-2xl">
             <i class="fa-solid fa-leaf"></i>
             FloraDesk
@@ -33,7 +33,7 @@
             <i id="icone-menu" class="fa-solid fa-bars"></i>
         </button>
     </header>
-    <main class="p-6 md:px-50 bg-gray-100">
+    <main class="p-6 bg-gray-100 md:px-8 lg:px-50">
         <section class="flex flex-col md:flex-row justify-between gap-4 mb-6">
             <div>
                 <h1 class="text-3xl font-bold">Inventaire des plantes</h1>
@@ -105,12 +105,12 @@
             <label>
                 Nom commun *
                 <input id = "nom" type="text" name ="nom" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
-                <p id="erreur-nom" class="hidden text-red-600 text-sm mt-1"></p>
+                <span id="erreur-nom" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 nom scientifique *
                 <input id = "nom_scientifique" type="text" name ="nom_scientifique" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
-                <p id="erreur-nom-scientifique" class="hidden text-red-600 text-sm mt-1"></p>
+                <span id="erreur-nom-scientifique" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 Catégorie *
@@ -123,7 +123,7 @@
                     <option value="Fruitier">Fruitier</option>
                     <option value="Ornementale">Ornementale</option>
                 </select>
-                <p id="erreur-categorie" class="hidden text-red-600 text-sm mt-1"></p>
+                <span id="erreur-categorie" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 Exposition *
@@ -133,22 +133,22 @@
                     <option value="Mi-ombre">Mi-ombre</option>
                     <option value="Ombre">Ombre</option>
                 </select>
-                <p id="erreur-exposition" class="hidden text-red-600 text-sm mt-1"></p>
+                <span id="erreur-exposition" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 Prix unitaire (DH) *
                 <input id="prix" type="number" name ="prix" min="0" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
-                <p id="erreur-prix" class="hidden text-red-600 text-sm mt-1"></p>
+                <span id="erreur-prix" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 Quantité en stock *
                 <input id ="quantite" type="number" name ="quantite" min="0" class="w-full border border-gray-300 rounded-lg p-3 mt-2" required>
-                <p id="erreur-quantite" class="hidden text-red-600 text-sm mt-1"></p>
+                <span id="erreur-quantite" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label class="md:col-span-2">
                 URL de l'image
                 <input id="image" type="url" name ="image" class="w-full border border-gray-300 rounded-lg p-3 mt-2">
-                <p id="erreur-image" class="hidden text-red-600 text-sm mt-1"></p>
+                <span id="erreur-image" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <div class="md:col-span-2 flex lg:justify-end gap-4 mt-4">
                 <button type="button" id="cancel-modal" class="border p-3 border-gray-300 rounded-lg">Annuler</button>
