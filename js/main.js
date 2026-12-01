@@ -13,7 +13,7 @@ const quantite = document.querySelector("#quantite");
 const image = document.querySelector("#image");
 const modal_plante = document.querySelector("#modal-plante");
 
-export let plantes = [];
+let plantes = [];
 
 if(!localStorage.getItem("plantes")) {
     afficher();
@@ -22,7 +22,7 @@ if(!localStorage.getItem("plantes")) {
     afficher_plantes(plantes);
 }
 
-async function afficher(){
+export async function afficher(){
     try{
         message_chargement.classList.remove("hidden");
         message_erreur.classList.add("hidden");
@@ -55,4 +55,3 @@ form_plante.addEventListener("submit",(e)=>{
     form_plante.reset();
     modal_plante.close();
 })
-afficher_plantes(plantes);
