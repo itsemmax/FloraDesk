@@ -1,5 +1,6 @@
 import {charger_plantes} from "./plants.js"
 import {afficher_plantes} from "./cards.js"
+import {validation} from "./validation.js"
 
 const message_chargement = document.querySelector("#message-chargement");
 const message_erreur = document.querySelector("#message-erreur");
@@ -39,6 +40,9 @@ export async function afficher(){
 }
 form_plante.addEventListener("submit",(e)=>{
     e.preventDefault();
+    if(!validation()){
+        return;
+    }
     let plante ={
         id: crypto.randomUUID(),
         name: nom.value.trim(),
