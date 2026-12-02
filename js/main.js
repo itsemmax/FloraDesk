@@ -78,3 +78,4 @@ form_plante.addEventListener("submit",(e)=>{
     form_plante.reset();
     modal_plante.close();
 })
+afficher_plantes(plantes);
