@@ -42,7 +42,7 @@ function tri_fct(plantes){
     return plantes;
 }
 
-function recherche_filter(plantes){
+export function recherche_filter(plantes){
     let lists = [...plantes];
     lists = rechercher(lists);
     lists = filter(lists);

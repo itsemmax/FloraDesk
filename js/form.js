@@ -14,8 +14,16 @@ const erreur_quantite = document.querySelector("#erreur-quantite");
 const erreur_image = document.querySelector("#erreur-image");
 const form_header = document.querySelector("#form_header");
 const submit_btn = document.querySelector("#submit_btn");
+const nom = document.querySelector("#nom");
+const nom_scientifique = document.querySelector("#nom_scientifique");
+const exposition = document.querySelector("#exposition");
+const image = document.querySelector("#image");
 
 function reset_validation(){
+    nom.readOnly = false;
+    nom_scientifique.readOnly = false;
+    exposition.disabled = false;
+    image.readOnly = false;
     erreur_nom.classList.add("hidden");
     erreur_nom_scientifique.classList.add("hidden");
     erreur_categorie.classList.add("hidden");

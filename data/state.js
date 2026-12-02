@@ -5,22 +5,18 @@ const message_erreur = document.querySelector("#message-erreur");
 
 export let plantes = [];
 
-if (localStorage.getItem("plantes")) {
-    plantes = JSON.parse(localStorage.getItem("plantes"));
-} else {
-    try {
+try{
+    if (localStorage.getItem("plantes")) {
+        plantes = JSON.parse(localStorage.getItem("plantes"));
+    } else {
         message_chargement?.classList.remove("hidden");
         message_erreur?.classList.add("hidden");
-
         plantes = await charger_plantes();
-
         localStorage.setItem("plantes", JSON.stringify(plantes));
-
-    } catch (error) {
-        message_erreur?.classList.remove("hidden");
-        console.error(error);
-
-    } finally {
-        message_chargement?.classList.add("hidden");
     }
+}catch (error) {
+    message_erreur?.classList.remove("hidden");
+    console.error(error);
+}finally{
+    message_chargement?.classList.add("hidden");
 }

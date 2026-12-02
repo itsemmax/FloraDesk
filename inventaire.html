@@ -119,12 +119,12 @@
         <form id="form-plante" class="grid grid-cols-1 md:grid-cols-2 gap-3 m-3" novalidate>
             <label>
                 Nom commun *
-                <input id = "nom" type="text" name ="nom" placeholder="Saisir le nom de la plante" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
+                <input id = "nom" type="text" name ="nom" placeholder="Saisir le nom de la plante" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2 read-only:bg-gray-200" required>
                 <span id="erreur-nom" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
                 nom scientifique
-                <input id = "nom_scientifique" type="text" name ="nom_scientifique" placeholder="Saisir le nom scientifique" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
+                <input id = "nom_scientifique" type="text" name ="nom_scientifique" placeholder="Saisir le nom scientifique" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2 read-only:bg-gray-200">
                 <span id="erreur-nom-scientifique" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
@@ -141,7 +141,7 @@
             </label>
             <label>
                 Exposition *
-                <select id="exposition" name="exposition" required class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
+                <select id="exposition" name="exposition" required class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2 disabled:bg-gray-200">
                     <option value="">Sélectionner une exposition</option>
                     <option value="Plein soleil">Plein soleil</option>
                     <option value="Mi-ombre">Mi-ombre</option>
@@ -162,7 +162,7 @@
             </label>
             <label class="md:col-span-2">
                 URL de l'image
-                <input id="image" type="url" name ="image" placeholder="https://exemple.com/plante.jpg" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2">
+                <input id="image" type="url" name ="image" placeholder="https://exemple.com/plante.jpg" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2 read-only:bg-gray-200">
                 <span id="erreur-image" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <div class="md:col-span-2 flex lg:justify-end gap-4 mt-4">

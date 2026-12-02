@@ -1,6 +1,7 @@
 import { plantes } from "../data/state.js";
-import {afficher_plantes, plante_mod_id ,reset_mod_id} from "./cards.js"
-import {validation} from "./validation.js"
+import {afficher_plantes, plante_mod_id ,reset_mod_id} from "./cards.js";
+import {validation} from "./validation.js";
+import {recherche_filter} from "./filters.js";
 
 
 const form_plante = document.querySelector("#form-plante");
@@ -45,11 +46,11 @@ form_plante.addEventListener("submit",(e)=>{
         plante.image = image.value || "./assets/images/image.png";
     }
     localStorage.setItem("plantes",JSON.stringify(plantes));
-    afficher_plantes(plantes);
+    afficher_plantes(recherche_filter(plantes));
     reset_mod_id();
     form_header.textContent = "Ajouter une plante";
     submit_btn.textContent = "Ajouter la plante";
     form_plante.reset();
     modal_plante.close();
 })
-afficher_plantes(plantes);
+afficher_plantes(recherche_filter(plantes));

@@ -115,11 +115,19 @@ export function afficher_plantes(lists) {
             exposition.value = plante.exposition;
             quantite.value = Number(plante.quantity);
             prix.value = Number(plante.price);
-            image.value = plante.image ;
-            
+            if(plante.image === "./assets/images/image.png") {
+                image.value = "";
+            }else{
+                image.value = plante.image || "";
+            }
+        
             plante_mod_id = plante.id;
             form_header.textContent = "Modifier une plante";
             submit_btn.textContent = "modifier la plante";
+            nom.readOnly = true;
+            nom_scientifique.readOnly = true;
+            exposition.disabled = true;
+            image.readOnly = true;
             modal_plante.showModal();
         })
         let button2 = document.createElement("button");
