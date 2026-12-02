@@ -17,7 +17,7 @@ function fill_kpis(plantes){
     if (!total_references || !total_stock || !valeur_stock) {
         return;
     }
-
+    
     total_references.textContent = plantes.length;
 
     let total1 = plantes.reduce((total, plante) => {

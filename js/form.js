@@ -15,7 +15,7 @@ const erreur_image = document.querySelector("#erreur-image");
 const form_header = document.querySelector("#form_header");
 const submit_btn = document.querySelector("#submit_btn");
 
-btn_ajouter.addEventListener("click",()=>{
+function reset_validation(){
     erreur_nom.classList.add("hidden");
     erreur_nom_scientifique.classList.add("hidden");
     erreur_categorie.classList.add("hidden");
@@ -23,16 +23,21 @@ btn_ajouter.addEventListener("click",()=>{
     erreur_prix.classList.add("hidden");
     erreur_quantite.classList.add("hidden");
     erreur_image.classList.add("hidden");
+}
+btn_ajouter.addEventListener("click",()=>{
+    reset_validation();
     form_plante.reset();
     modal_plante.showModal();
 })
 close_modal.addEventListener("click",()=>{
+    reset_validation();
     reset_mod_id();
     form_header.textContent = "Ajouter une plante";
     submit_btn.textContent = "Ajouter la plante";
     modal_plante.close();
 })
 cancel_modal.addEventListener("click",()=>{
+    reset_validation();
     reset_mod_id();
     form_header.textContent = "Ajouter une plante";
     submit_btn.textContent = "Ajouter la plante";

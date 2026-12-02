@@ -18,7 +18,7 @@ const submit_btn = document.querySelector("#submit_btn");
 
 
 
-let plantes = [];
+export let plantes = [];
 
 if(!localStorage.getItem("plantes")) {
     afficher();
@@ -51,7 +51,7 @@ form_plante.addEventListener("submit",(e)=>{
         let plante ={
             id: crypto.randomUUID(),
             name: nom.value.trim(),
-            scientificName: nom_scientifique.value.trim(),
+            scientificName: nom_scientifique.value.trim() || "",
             category: categorie.value,
             exposition: exposition.value,
             quantity: Number(quantite.value),
@@ -63,7 +63,7 @@ form_plante.addEventListener("submit",(e)=>{
     else{
         const plante = plantes.find(plante=>plante.id === plante_mod_id);
         plante.name = nom.value.trim();
-        plante.scientificName = nom_scientifique.value.trim();
+        plante.scientificName = nom_scientifique.value.trim()|| "";
         plante.category = categorie.value,
         plante.exposition = exposition.value,
         plante.quantity = Number(quantite.value),

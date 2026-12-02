@@ -126,7 +126,19 @@ export function afficher_plantes(plantes) {
         let i3 = document.createElement("i");
         i3.className = "fa-solid fa-trash";
         button2.append(i3);
-
+        button2.addEventListener("click",()=>{
+            const confirmation = confirm("Êtes-vous sûr de vouloir supprimer cette plante ?");
+            if(!confirmation){
+                return;
+            }
+            const index = plantes.findIndex(list => list.id === plante.id);
+            if(index === -1){
+                return;
+            }
+            plantes.splice(index,1);
+            localStorage.setItem("plantes",JSON.stringify(plantes));
+            afficher_plantes(plantes);
+        })
         div4.append(button1, button2);
         div1.append(div2, h2, p1, p2, div3, div4);
         article.append(img, div1);
