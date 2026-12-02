@@ -1,3 +1,5 @@
+import { plantes } from "../data/state.js";
+
 const liste_plantes = document.querySelector("#liste-plantes");
 const nombre_plantes = document.querySelector("#nombre-plantes");
 const etat_vide = document.querySelector("#etat-vide");
@@ -19,23 +21,23 @@ export function reset_mod_id(){
     plante_mod_id = null;
 }
 
-export function afficher_plantes(plantes) {
+export function afficher_plantes(lists) {
     liste_plantes.innerHTML = "";
-    nombre_plantes.textContent = `${plantes.length} plantes affichées`;
+    nombre_plantes.textContent = `${lists.length} plantes affichées`;
 
-    if (plantes.length === 0) {
+    if (lists.length === 0) {
         etat_vide.classList.remove("hidden");
         return;
     }
 
     etat_vide.classList.add("hidden");
 
-    plantes.forEach((plante) => {
+    lists.forEach((plante) => {
         let article = document.createElement("article");
         article.className = "bg-white rounded-xl";
 
         let img = document.createElement("img");
-        img.src = plante.image || "./assets/images/placeholder.jpg";
+        img.src = plante.image || "./assets/images/image.png";
         img.alt = plante.name;
         img.className = "w-full h-60 object-cover";
 
@@ -113,7 +115,7 @@ export function afficher_plantes(plantes) {
             exposition.value = plante.exposition;
             quantite.value = Number(plante.quantity);
             prix.value = Number(plante.price);
-            image.value = plante.image || "";
+            image.value = plante.image ;
             
             plante_mod_id = plante.id;
             form_header.textContent = "Modifier une plante";
@@ -137,7 +139,9 @@ export function afficher_plantes(plantes) {
             }
             plantes.splice(index,1);
             localStorage.setItem("plantes",JSON.stringify(plantes));
-            afficher_plantes(plantes);
+            
+            const nouvelles_lists = lists.filter(list => list.id !== plante.id);
+            afficher_plantes(nouvelles_lists);
         })
         div4.append(button1, button2);
         div1.append(div2, h2, p1, p2, div3, div4);
