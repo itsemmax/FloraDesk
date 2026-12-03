@@ -72,148 +72,152 @@
         <section class = "flex flex-col gap-5 mt-10">
                 <h2 class="text-2xl font-bold">Météo agricole</h2>
             <div class="bg-white rounded-xl p-6 ">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="md:col-span-3 flex justify-end">
-                        <input type="text" id="ville" list="villes" name="ville" value ="Youssoufia" class = "border border-[#C4D7C5] rounded-lg p-2 px-4" placeholder="Rechercher une ville...">
-                        <datalist id="villes">
-                            <option value="Agadir">Agadir</option>
-                            <option value="Agdz">Agdz</option>
-                            <option value="Ahfir">Ahfir</option>
-                            <option value="Aïn Aouda">Aïn Aouda</option>
-                            <option value="Aïn Beni Mathar">Aïn Beni Mathar</option>
-                            <option value="Aïn Harrouda">Aïn Harrouda</option>
-                            <option value="Aïn Taoujdate">Aïn Taoujdate</option>
-                            <option value="Al Hoceïma">Al Hoceïma</option>
-                            <option value="Amizmiz">Amizmiz</option>
-                            <option value="Arfoud">Arfoud</option>
-                            <option value="Asilah">Asilah</option>
-                            <option value="Azemmour">Azemmour</option>
-                            <option value="Azilal">Azilal</option>
-                            <option value="Azrou">Azrou</option>
-                            <option value="Beni Mellal">Beni Mellal</option>
-                            <option value="Benslimane">Benslimane</option>
-                            <option value="Berkane">Berkane</option>
-                            <option value="Berrechid">Berrechid</option>
-                            <option value="Bouarfa">Bouarfa</option>
-                            <option value="Boujdour">Boujdour</option>
-                            <option value="Boujniba">Boujniba</option>
-                            <option value="Boulemane">Boulemane</option>
-                            <option value="Bouskoura">Bouskoura</option>
-                            <option value="Bouznika">Bouznika</option>
-                            <option value="Casablanca">Casablanca</option>
-                            <option value="Chefchaouen">Chefchaouen</option>
-                            <option value="Chichaoua">Chichaoua</option>
-                            <option value="Dakhla">Dakhla</option>
-                            <option value="Dar Bouazza">Dar Bouazza</option>
-                            <option value="Demnate">Demnate</option>
-                            <option value="El Hajeb">El Hajeb</option>
-                            <option value="El Jadida">El Jadida</option>
-                            <option value="El Kelaa des Sraghna">El Kelaa des Sraghna</option>
-                            <option value="Errachidia">Errachidia</option>
-                            <option value="Essaouira">Essaouira</option>
-                            <option value="Fès">Fès</option>
-                            <option value="Figuig">Figuig</option>
-                            <option value="Fnideq">Fnideq</option>
-                            <option value="Fquih Ben Salah">Fquih Ben Salah</option>
-                            <option value="Guelmim">Guelmim</option>
-                            <option value="Guercif">Guercif</option>
-                            <option value="Ifrane">Ifrane</option>
-                            <option value="Imintanoute">Imintanoute</option>
-                            <option value="Imouzzer Kandar">Imouzzer Kandar</option>
-                            <option value="Inezgane">Inezgane</option>
-                            <option value="Jerada">Jerada</option>
-                            <option value="Kasba Tadla">Kasba Tadla</option>
-                            <option value="Kénitra">Kénitra</option>
-                            <option value="Khemisset">Khemisset</option>
-                            <option value="Khenifra">Khenifra</option>
-                            <option value="Khouribga">Khouribga</option>
-                            <option value="Ksar El Kebir">Ksar El Kebir</option>
-                            <option value="Laâyoune">Laâyoune</option>
-                            <option value="Larache">Larache</option>
-                            <option value="Marrakech">Marrakech</option>
-                            <option value="Martil">Martil</option>
-                            <option value="M'diq">M'diq</option>
-                            <option value="Mediouna">Mediouna</option>
-                            <option value="Mehdia">Mehdia</option>
-                            <option value="Meknès">Meknès</option>
-                            <option value="Midelt">Midelt</option>
-                            <option value="Mirleft">Mirleft</option>
-                            <option value="Mohammedia">Mohammedia</option>
-                            <option value="Moulay Bousselham">Moulay Bousselham</option>
-                            <option value="Moulay Idriss Zerhoun">Moulay Idriss Zerhoun</option>
-                            <option value="Nador">Nador</option>
-                            <option value="Oualidia">Oualidia</option>
-                            <option value="Ouarzazate">Ouarzazate</option>
-                            <option value="Ouazzane">Ouazzane</option>
-                            <option value="Oued Zem">Oued Zem</option>
-                            <option value="Oujda">Oujda</option>
-                            <option value="Oulad Teima">Oulad Teima</option>
-                            <option value="Rabat">Rabat</option>
-                            <option value="Rich">Rich</option>
-                            <option value="Rissani">Rissani</option>
-                            <option value="Safi">Safi</option>
-                            <option value="Salé">Salé</option>
-                            <option value="Sefrou">Sefrou</option>
-                            <option value="Settat">Settat</option>
-                            <option value="Sidi Bennour">Sidi Bennour</option>
-                            <option value="Sidi Ifni">Sidi Ifni</option>
-                            <option value="Sidi Kacem">Sidi Kacem</option>
-                            <option value="Sidi Rahal">Sidi Rahal</option>
-                            <option value="Sidi Slimane">Sidi Slimane</option>
-                            <option value="Sidi Yahya El Gharb">Sidi Yahya El Gharb</option>
-                            <option value="Skhirat">Skhirat</option>
-                            <option value="Smara">Smara</option>
-                            <option value="Souk El Arbaa">Souk El Arbaa</option>
-                            <option value="Tafraout">Tafraout</option>
-                            <option value="Tahla">Tahla</option>
-                            <option value="Taliouine">Taliouine</option>
-                            <option value="Tameslouht">Tameslouht</option>
-                            <option value="Tamraght">Tamraght</option>
-                            <option value="Tan-Tan">Tan-Tan</option>
-                            <option value="Tanger">Tanger</option>
-                            <option value="Taounate">Taounate</option>
-                            <option value="Taourirt">Taourirt</option>
-                            <option value="Tarfaya">Tarfaya</option>
-                            <option value="Taroudant">Taroudant</option>
-                            <option value="Tata">Tata</option>
-                            <option value="Taza">Taza</option>
-                            <option value="Témara">Témara</option>
-                            <option value="Tétouan">Tétouan</option>
-                            <option value="Tiflet">Tiflet</option>
-                            <option value="Tinghir">Tinghir</option>
-                            <option value="Tiznit">Tiznit</option>
-                            <option value="Youssoufia">Youssoufia</option>
-                            <option value="Zagora">Zagora</option>
-                            <option value="Zaïo">Zaïo</option>
-                        </datalist>
-                    </div>
-                    <div class="flex items-center justify-center gap-4">
-                        <i id="icone-meteo" class="fa-solid fa-cloud-sun text-5xl text-[#487B65]"></i>
-                        <div>
-                            <p id="temperature" class="text-4xl font-bold">0 °C</p>
-                            <p id="description-meteo" class="text-[17px] text-[#487B65] mt-2">Partiellement nuageux</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="md:col-span-3 flex justify-end">
+                            <div>
+                            <input type="text" id="ville" list="villes" name="ville" value="Youssoufia" class = "border border-[#C4D7C5] rounded-lg p-2 px-4" placeholder="Rechercher une ville...">
+                            <datalist id="villes">
+                                <option value="Agadir">Agadir</option>
+                                <option value="Agdz">Agdz</option>
+                                <option value="Ahfir">Ahfir</option>
+                                <option value="Aïn Aouda">Aïn Aouda</option>
+                                <option value="Aïn Beni Mathar">Aïn Beni Mathar</option>
+                                <option value="Aïn Harrouda">Aïn Harrouda</option>
+                                <option value="Aïn Taoujdate">Aïn Taoujdate</option>
+                                <option value="Al Hoceïma">Al Hoceïma</option>
+                                <option value="Amizmiz">Amizmiz</option>
+                                <option value="Arfoud">Arfoud</option>
+                                <option value="Asilah">Asilah</option>
+                                <option value="Azemmour">Azemmour</option>
+                                <option value="Azilal">Azilal</option>
+                                <option value="Azrou">Azrou</option>
+                                <option value="Beni Mellal">Beni Mellal</option>
+                                <option value="Benslimane">Benslimane</option>
+                                <option value="Berkane">Berkane</option>
+                                <option value="Berrechid">Berrechid</option>
+                                <option value="Bouarfa">Bouarfa</option>
+                                <option value="Boujdour">Boujdour</option>
+                                <option value="Boujniba">Boujniba</option>
+                                <option value="Boulemane">Boulemane</option>
+                                <option value="Bouskoura">Bouskoura</option>
+                                <option value="Bouznika">Bouznika</option>
+                                <option value="Casablanca">Casablanca</option>
+                                <option value="Chefchaouen">Chefchaouen</option>
+                                <option value="Chichaoua">Chichaoua</option>
+                                <option value="Dakhla">Dakhla</option>
+                                <option value="Dar Bouazza">Dar Bouazza</option>
+                                <option value="Demnate">Demnate</option>
+                                <option value="El Hajeb">El Hajeb</option>
+                                <option value="El Jadida">El Jadida</option>
+                                <option value="El Kelaa des Sraghna">El Kelaa des Sraghna</option>
+                                <option value="Errachidia">Errachidia</option>
+                                <option value="Essaouira">Essaouira</option>
+                                <option value="Fès">Fès</option>
+                                <option value="Figuig">Figuig</option>
+                                <option value="Fnideq">Fnideq</option>
+                                <option value="Fquih Ben Salah">Fquih Ben Salah</option>
+                                <option value="Guelmim">Guelmim</option>
+                                <option value="Guercif">Guercif</option>
+                                <option value="Ifrane">Ifrane</option>
+                                <option value="Imintanoute">Imintanoute</option>
+                                <option value="Imouzzer Kandar">Imouzzer Kandar</option>
+                                <option value="Inezgane">Inezgane</option>
+                                <option value="Jerada">Jerada</option>
+                                <option value="Kasba Tadla">Kasba Tadla</option>
+                                <option value="Kénitra">Kénitra</option>
+                                <option value="Khemisset">Khemisset</option>
+                                <option value="Khenifra">Khenifra</option>
+                                <option value="Khouribga">Khouribga</option>
+                                <option value="Ksar El Kebir">Ksar El Kebir</option>
+                                <option value="Laâyoune">Laâyoune</option>
+                                <option value="Larache">Larache</option>
+                                <option value="Marrakech">Marrakech</option>
+                                <option value="Martil">Martil</option>
+                                <option value="M'diq">M'diq</option>
+                                <option value="Mediouna">Mediouna</option>
+                                <option value="Mehdia">Mehdia</option>
+                                <option value="Meknès">Meknès</option>
+                                <option value="Midelt">Midelt</option>
+                                <option value="Mirleft">Mirleft</option>
+                                <option value="Mohammedia">Mohammedia</option>
+                                <option value="Moulay Bousselham">Moulay Bousselham</option>
+                                <option value="Moulay Idriss Zerhoun">Moulay Idriss Zerhoun</option>
+                                <option value="Nador">Nador</option>
+                                <option value="Oualidia">Oualidia</option>
+                                <option value="Ouarzazate">Ouarzazate</option>
+                                <option value="Ouazzane">Ouazzane</option>
+                                <option value="Oued Zem">Oued Zem</option>
+                                <option value="Oujda">Oujda</option>
+                                <option value="Oulad Teima">Oulad Teima</option>
+                                <option value="Rabat">Rabat</option>
+                                <option value="Rich">Rich</option>
+                                <option value="Rissani">Rissani</option>
+                                <option value="Safi">Safi</option>
+                                <option value="Salé">Salé</option>
+                                <option value="Sefrou">Sefrou</option>
+                                <option value="Settat">Settat</option>
+                                <option value="Sidi Bennour">Sidi Bennour</option>
+                                <option value="Sidi Ifni">Sidi Ifni</option>
+                                <option value="Sidi Kacem">Sidi Kacem</option>
+                                <option value="Sidi Rahal">Sidi Rahal</option>
+                                <option value="Sidi Slimane">Sidi Slimane</option>
+                                <option value="Sidi Yahya El Gharb">Sidi Yahya El Gharb</option>
+                                <option value="Skhirat">Skhirat</option>
+                                <option value="Smara">Smara</option>
+                                <option value="Souk El Arbaa">Souk El Arbaa</option>
+                                <option value="Tafraout">Tafraout</option>
+                                <option value="Tahla">Tahla</option>
+                                <option value="Taliouine">Taliouine</option>
+                                <option value="Tameslouht">Tameslouht</option>
+                                <option value="Tamraght">Tamraght</option>
+                                <option value="Tan-Tan">Tan-Tan</option>
+                                <option value="Tanger">Tanger</option>
+                                <option value="Taounate">Taounate</option>
+                                <option value="Taourirt">Taourirt</option>
+                                <option value="Tarfaya">Tarfaya</option>
+                                <option value="Taroudant">Taroudant</option>
+                                <option value="Tata">Tata</option>
+                                <option value="Taza">Taza</option>
+                                <option value="Témara">Témara</option>
+                                <option value="Tétouan">Tétouan</option>
+                                <option value="Tiflet">Tiflet</option>
+                                <option value="Tinghir">Tinghir</option>
+                                <option value="Tiznit">Tiznit</option>
+                                <option value="Youssoufia">Youssoufia</option>
+                                <option value="Zagora">Zagora</option>
+                                <option value="Zaïo">Zaïo</option>
+                            </datalist>
+                            <p id="erreur-meteo" class="hidden text-red-600 text-sm mt-4"></p>
+                        </div>
+                        </div>
+                    <div id="meteo" class ="md:col-span-3 grid grid-cols-1 md:grid-cols-3 justify-end">   
+                        <div class="col-span-1 flex items-center justify-center gap-4">
+                            <i id="icon-meteo" class="fa-solid fa-question text-gray-400 text-5xl"></i>
+                            <div>
+                                <p id="temperature" class="text-4xl font-bold">0 °C</p>
+                                <p id="description-meteo" class="text-[17px] text-[#487B65] mt-2">Partiellement nuageux</p>
+                            </div>
+                        </div>
+                        <div class="col-span-1 flex flex-col items-center justify-center gap-2">
+                            <i class="fa-solid fa-wind text-[#487B65] text-xl"></i>
+                            <p id="vent" class="text-xl font-semibold">0 km/h</p>
+                            <p class="text-[17px] text-[#487B65]">Vent</p>
+                        </div>
+                        <div class="col-span-1 flex flex-col items-center justify-center gap-2">
+                            <i class="fa-solid fa-droplet text-[#487B65] text-xl"></i>
+                            <p id="precipitations" class="text-xl font-semibold">0 mm</p>
+                            <p class="text-[17px] text-[#487B65]">Précipitations</p>
+                        </div>
+                        <div class="md:col-span-3 border-t border-[#C4D7C5] mt-6 pt-5 flex items-center gap-3">
+                            <i class="fa-solid fa-seedling text-[#244D3D] text-xl"></i>
+                            <div>
+                                <h3 class="font-semibold text-[#244D3D]">Conseil du jour</h3>
+                                <p id="conseil-meteo" class="text-[17px] text-[#487B65] mt-1">Conditions favorables. Arrosez modérément vos plantes.</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="flex flex-col items-center justify-center gap-2">
-                        <i class="fa-solid fa-wind text-[#487B65] text-xl"></i>
-                        <p id="vent" class="text-xl font-semibold">0 km/h</p>
-                        <p class="text-[17px] text-[#487B65]">Vent</p>
-                    </div>
-                    <div class="flex flex-col items-center justify-center gap-2">
-                        <i class="fa-solid fa-droplet text-[#487B65] text-xl"></i>
-                        <p id="precipitations" class="text-xl font-semibold">0 mm</p>
-                        <p class="text-[17px] text-[#487B65]">Précipitations</p>
-                    </div>
                 </div>
-                <div class="border-t border-[#C4D7C5] mt-6 pt-5 flex items-center gap-3">
-                    <i class="fa-solid fa-seedling text-[#244D3D] text-xl"></i>
-                    <div>
-                        <h3 class="font-semibold text-[#244D3D]">Conseil du jour</h3>
-                        <p id="conseil-meteo" class="text-[17px] text-[#487B65] mt-1">Conditions favorables. Arrosez modérément vos plantes.</p>
-                    </div>
-                </div>
-                <p id="message-chargement-meteo" role="status" class="hidden text-[#487B65] text-sm mt-4">Chargement de la météo...</p>
-                <p id="erreur-meteo" role="alert" class="hidden text-red-600 text-sm mt-4"></p>
+                <p id="message-chargement-meteo" class="hidden text-[#487B65] text-sm mt-4">Chargement de la météo...</p>
             </div>
         </section>
     </main>

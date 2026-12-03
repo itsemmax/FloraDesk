@@ -6,15 +6,16 @@ const message_erreur = document.querySelector("#message-erreur");
 export let plantes = [];
 
 try{
-    if (localStorage.getItem("plantes")) {
+    if(localStorage.getItem("plantes")) {
         plantes = JSON.parse(localStorage.getItem("plantes"));
-    } else {
+    }
+    else{
         message_chargement?.classList.remove("hidden");
         message_erreur?.classList.add("hidden");
         plantes = await charger_plantes();
         localStorage.setItem("plantes", JSON.stringify(plantes));
     }
-}catch (error) {
+}catch (error){
     message_erreur?.classList.remove("hidden");
     console.error(error);
 }finally{

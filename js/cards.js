@@ -142,9 +142,6 @@ export function afficher_plantes(lists) {
                 return;
             }
             const index = plantes.findIndex(list => list.id === plante.id);
-            if(index === -1){
-                return;
-            }
             plantes.splice(index,1);
             localStorage.setItem("plantes",JSON.stringify(plantes));
             
