@@ -184,6 +184,12 @@ async function afficher_meteo(ville){
         erreur_meteo.textContent = error.message;
         erreur_meteo.classList.remove("hidden");
         meteo.classList.remove("hidden");
+        temperature.textContent = `0 °C`;
+        vent.textContent = `0 km/h`;
+        precipitations.textContent =`0 mm`;
+        description_meteo.textContent = "--" ;
+        conseil_meteo.textContent = "--";
+        icon_meteo.className = `fa-solid fa-question text-5xl`;
         console.error(error);
     }finally{
         message_chargement_meteo.classList.add("hidden");

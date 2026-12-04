@@ -53,7 +53,7 @@ export function validation(){
     else{
         erreur_exposition.classList.add("hidden");
     }
-    if(!regex_prix.test(prix.value.trim())){
+    if(!regex_prix.test(prix.value.trim()) || Number(prix.value.trim()) === 0){
         erreur_prix.classList.remove("hidden");
         erreur_prix.textContent = "Veuillez saisir un prix positif ou nul.";
         valide =false;
@@ -104,7 +104,7 @@ exposition.addEventListener("change",()=>{
 prix.addEventListener("input",()=>{
     erreur_prix.classList.add("hidden");
     const regex_prix = /^\d+(\.\d{1,2})?$/;
-    if(!regex_prix.test(prix.value.trim())){
+    if((!regex_prix.test(prix.value.trim()) || Number(prix.value.trim()) === 0)){
         erreur_prix.classList.remove("hidden");
         erreur_prix.textContent = "Veuillez saisir un prix positif ou nul.";
     }

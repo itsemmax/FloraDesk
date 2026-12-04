@@ -174,18 +174,6 @@ export function afficher_plantes(lists) {
                 confirmButtonColor: "#15803d"
             });
         });
-        // button2.addEventListener("click",()=>{
-        //     const confirmation = confirm("Êtes-vous sûr de vouloir supprimer cette plante ?");
-        //     if(!confirmation){
-        //         return;
-        //     }
-        //     const index = plantes.findIndex(list => list.id === plante.id);
-        //     plantes.splice(index,1);
-        //     localStorage.setItem("plantes",JSON.stringify(plantes));
-            
-        //     const nouvelles_lists = lists.filter(list => list.id !== plante.id);
-        //     afficher_plantes(nouvelles_lists);
-        // })
         div4.append(button1, button2);
         div1.append(div2, h2, p1, p2, div3, div4);
         article.append(img, div1);

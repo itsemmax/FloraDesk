@@ -13,7 +13,7 @@
     <script type = "module" src="./js/main.js"></script>
     <script type="module" src="./js/filters.js"></script>
 </head>
-<body class="bg-[#F7F6F0] text-[#244D3D] min-h-screen">
+<body class="bg-[#F7F6F0] text-[#244D3D] min-h-screen flex flex-col has-[dialog:modal]:overflow-hidden">
     <header class = "text-white bg-[#244D3D] p-4 flex justify-between md:px-8 lg:px-50 flex-wrap items-center">
         <a href="index.html" class = "font-bold text-2xl">
             <i class="fa-solid fa-leaf"></i>
@@ -35,7 +35,7 @@
             </div>
         </nav>
     </header>
-    <main class="p-6 bg-[#F7F6F0] md:px-8 lg:px-50">
+    <main class="flex-1 p-6 bg-[#F7F6F0] md:px-8 lg:px-50">
         <section class="flex flex-col md:flex-row justify-between gap-4 mb-6">
             <div>
                 <h1 class="text-3xl font-bold">Inventaire des plantes</h1>
@@ -153,7 +153,7 @@
             </label>
             <label>
                 Prix unitaire (DH) *
-                <input id="prix" type="number" name ="prix" min="0" step="0.01" placeholder="Saisir le prix en DH" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
+                <input id="prix" type="number" name ="prix" min="1" step="0.01" placeholder="Saisir le prix en DH" class="w-full border border-[#C4D7C5] rounded-lg p-3 mt-2" required>
                 <span id="erreur-prix" class="hidden text-red-600 text-sm mt-1"></span>
             </label>
             <label>
