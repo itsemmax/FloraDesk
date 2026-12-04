@@ -7,6 +7,7 @@
     <title>FloraDesk - Inventaire</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script type = "module" src="./js/menu.js"></script>
     <script type = "module" src="./js/form.js"></script>
     <script type = "module" src="./js/main.js"></script>
@@ -40,7 +41,7 @@
                 <h1 class="text-3xl font-bold">Inventaire des plantes</h1>
                 <p class="text-[#487B65] mt-2">Consultez et gérez les plantes de votre pépinière.</p>
             </div>
-            <button type="button" id="btn-ajouter" class="bg-[#244D3D] text-white px-5 py-3 rounded-lg hover:bg-[#487B65]">
+            <button type="button" id="btn-ajouter" class="bg-[#244D3D] text-white px-5 py-3 rounded-lg hover:bg-[#487B65] cursor-pointer">
                 <i class="fa-solid fa-plus mr-2"></i>
                 Ajouter une plante
             </button>
@@ -74,7 +75,7 @@
                         <option value="quantite-desc">Quantité décroissante</option>
                     </select>
                 </div>
-                <button type="button" id="btn-reinitialiser" class="border border-[#C4D7C5] rounded-lg px-4 py-2 hover:bg-[#C4D7C5]">
+                <button type="button" id="btn-reinitialiser" class="border border-[#C4D7C5] rounded-lg px-4 py-2 hover:bg-[#C4D7C5] cursor-pointer">
                     <i class="fa-solid fa-rotate-left mr-2"></i>
                     Réinitialiser
                 </button>
@@ -83,7 +84,7 @@
         <section class="mt-6">
             <p id="nombre-plantes" class="text-[#487B65] text-sm mb-4" aria-live="polite">0 plantes affichées</p>
             <div id="liste-plantes" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                
+
             </div>
             <div id="etat-vide" class="hidden text-center bg-white rounded-xl p-10 mt-5">
                 <i class="fa-solid fa-seedling text-[#487B65] text-4xl"></i>

@@ -107,7 +107,7 @@ export function afficher_plantes(lists) {
 
         let button1 = document.createElement("button");
         button1.type = "button";
-        button1.className = "flex-1 text-center bg-[#C4D7C5] text-[#244D3D] rounded-lg py-2";
+        button1.className = "flex-1 text-center bg-[#C4D7C5] text-[#244D3D] rounded-lg py-2 hover:bg-[#E5D6BE] cursor-pointer";
         let i2 = document.createElement("i");
         i2.className = "fa-solid fa-pen mr-2";
         button1.append(i2, "Modifier");
@@ -135,22 +135,57 @@ export function afficher_plantes(lists) {
         })
         let button2 = document.createElement("button");
         button2.type = "button";
-        button2.className = "btn-supprimer bg-red-50 text-red-600 px-4 py-2 rounded-lg";
+        button2.className = "btn-supprimer bg-red-50 text-red-600 px-4 py-2 rounded-lg hover:bg-red-200 cursor-pointer";
         let i3 = document.createElement("i");
         i3.className = "fa-solid fa-trash";
         button2.append(i3);
-        button2.addEventListener("click",()=>{
-            const confirmation = confirm("Êtes-vous sûr de vouloir supprimer cette plante ?");
-            if(!confirmation){
+        button2.addEventListener("click", async () => {
+            const confirmation = await Swal.fire({
+                title: "Supprimer cette plante ?",
+                text: "Cette action est irréversible.",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonColor: "#dc2626",
+                cancelButtonColor: "#6b7280",
+                confirmButtonText: "Supprimer",
+                cancelButtonText: "Annuler"
+            });
+
+            if (!confirmation.isConfirmed) {
                 return;
             }
+
             const index = plantes.findIndex(list => list.id === plante.id);
-            plantes.splice(index,1);
-            localStorage.setItem("plantes",JSON.stringify(plantes));
-            
+
+            if (index === -1) {
+                return;
+            }
+
+            plantes.splice(index, 1);
+            localStorage.setItem("plantes", JSON.stringify(plantes));
+
             const nouvelles_lists = lists.filter(list => list.id !== plante.id);
             afficher_plantes(nouvelles_lists);
-        })
+
+            Swal.fire({
+                title: "Plante supprimée !",
+                text: "La plante a été supprimée avec succès.",
+                icon: "success",
+                confirmButtonColor: "#15803d"
+            });
+        });
+        // button2.addEventListener("click",()=>{
+        //     const confirmation = confirm("Êtes-vous sûr de vouloir supprimer cette plante ?");
+        //     if(!confirmation){
+        //         return;
+        //     }
+        //     const index = plantes.findIndex(list => list.id === plante.id);
+        //     plantes.splice(index,1);
+        //     localStorage.setItem("plantes",JSON.stringify(plantes));
+            
+        //     const nouvelles_lists = lists.filter(list => list.id !== plante.id);
+        //     afficher_plantes(nouvelles_lists);
+        // })
         div4.append(button1, button2);
         div1.append(div2, h2, p1, p2, div3, div4);
         article.append(img, div1);
@@ -163,7 +198,6 @@ export function afficher_stock_critique(plantes){
 
     liste_stock_critique.textContent = "";
     nombre_stock_critique.textContent = `${plantes_critiques.length} références`;
-
     if (plantes_critiques.length === 0) {
         table_stock_critique.classList.add("hidden");
         etat_vide_stock_critique.classList.remove("hidden");
@@ -175,7 +209,7 @@ export function afficher_stock_critique(plantes){
     plantes_critiques.forEach(plante => {
 
         const tr = document.createElement("tr");
-        tr.className = "border-b border-[#C4D7C5]";
+        tr.className = "p-2";
 
         const td1 = document.createElement("td");
         td1.className = "p-3 font-semibold";
@@ -200,7 +234,6 @@ export function afficher_stock_critique(plantes){
         }else{
             span.textContent = "Stock critique";
         }
-        
         td4.append(span);
         tr.append(td1, td2, td3, td4);
         liste_stock_critique.append(tr);

@@ -2,9 +2,10 @@ import { charger_plantes } from "../js/plants.js";
 
 const message_chargement = document.querySelector("#message-chargement");
 const message_erreur = document.querySelector("#message-erreur");
+const ville = document.querySelector("#ville");
 
 export let plantes = [];
-
+export let ville_rech = null;
 try{
     if(localStorage.getItem("plantes")) {
         plantes = JSON.parse(localStorage.getItem("plantes"));
@@ -14,6 +15,7 @@ try{
         message_erreur?.classList.add("hidden");
         plantes = await charger_plantes();
         localStorage.setItem("plantes", JSON.stringify(plantes));
+
     }
 }catch (error){
     message_erreur?.classList.remove("hidden");

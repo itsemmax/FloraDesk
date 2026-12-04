@@ -1,4 +1,4 @@
-import { plantes } from "../data/state.js";
+import { plantes ,ville_rech} from "../data/state.js";
 import {chercher_ville, charger_meteo} from "./wheater.js";
 import {afficher_stock_critique} from "./cards.js";
 
@@ -179,7 +179,6 @@ async function afficher_meteo(ville){
         description_meteo.textContent = description_meteo_fct(data.weather_code);
         conseil_meteo.textContent = conseil_meteo_fct(data);
         icon_meteo.className = `fa-solid ${icon_meteo_fct(data.weather_code)} text-5xl`;
-
         meteo.classList.remove("hidden");
     }catch(error){
         erreur_meteo.textContent = error.message;
@@ -193,6 +192,6 @@ async function afficher_meteo(ville){
 ville.addEventListener("change",async()=>{
     await afficher_meteo(ville.value);
 })
-await afficher_meteo(ville.value);
 fill_kpis(plantes);
 afficher_stock_critique(plantes);
+await afficher_meteo(ville.value);
