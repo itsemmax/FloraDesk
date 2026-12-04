@@ -178,7 +178,7 @@ async function afficher_meteo(ville){
         precipitations.textContent =`${data.precipitation} mm`;
         description_meteo.textContent = description_meteo_fct(data.weather_code);
         conseil_meteo.textContent = conseil_meteo_fct(data);
-        icon_meteo.className = `fa-solid ${icon_meteo_fct(data.weather_code)} text-5xl`;
+        icon_meteo.className = `fa-solid ${icon_meteo_fct(data.weather_code)} text-4xl`;
         meteo.classList.remove("hidden");
     }catch(error){
         erreur_meteo.textContent = error.message;

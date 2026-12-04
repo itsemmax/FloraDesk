@@ -42,10 +42,10 @@ export function afficher_plantes(lists) {
         let img = document.createElement("img");
         img.src = plante.image || "./assets/images/image.png";
         img.alt = plante.name;
-        img.className = "w-full h-60 object-cover";
+        img.className = "w-full h-40 object-cover rounded-t-xl";
 
         let div1 = document.createElement("div");
-        div1.className = "p-5";
+        div1.className = "p-3";
 
         let div2 = document.createElement("div");
         div2.className = "flex flex-wrap items-center justify-between gap-2";
@@ -64,11 +64,11 @@ export function afficher_plantes(lists) {
         }
 
         let h2 = document.createElement("h2");
-        h2.className = "text-xl font-bold mt-3 text-[#244D3D]";
+        h2.className = "text-lg font-bold mt-2 text-[#244D3D]";
         h2.textContent = plante.name;
 
         let p1 = document.createElement("p");
-        p1.className = "text-[#487B65]  text-sm mt-1";
+        p1.className = "text-[#487B65]";
         p1.textContent = plante.scientificName || "Non renseigné";
 
         let p2 = document.createElement("p");
@@ -87,10 +87,10 @@ export function afficher_plantes(lists) {
         p2.append(i1, plante.exposition);
 
         let div3 = document.createElement("div");
-        div3.className = "flex items-center justify-between border-t border-[#C4D7C5] mt-4 pt-4";
+        div3.className = "flex items-center justify-between border-t border-[#C4D7C5] mt-3 pt-3";
 
         let p3 = document.createElement("p");
-        p3.className = "text-[#244D3D] text-2xl font-bold";
+        p3.className = "text-[#244D3D] text-xl font-bold";
         p3.textContent = `${plante.price} DH`;
 
         let p4 = document.createElement("p");
@@ -103,7 +103,7 @@ export function afficher_plantes(lists) {
         div3.append(p3, p4);
 
         let div4 = document.createElement("div");
-        div4.className = "flex gap-3 mt-5";
+        div4.className = "flex gap-3 mt-3";
 
         let button1 = document.createElement("button");
         button1.type = "button";
