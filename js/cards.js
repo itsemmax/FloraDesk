@@ -13,7 +13,10 @@ const quantite = document.querySelector("#quantite");
 const image = document.querySelector("#image");
 const submit_btn = document.querySelector("#submit_btn");
 const form_header = document.querySelector("#form_header");
-
+const nombre_stock_critique = document.querySelector("#nombre-stock-critique");
+const liste_stock_critique = document.querySelector("#liste-stock-critique");
+const table_stock_critique = document.querySelector("#table-stock-critique");
+const etat_vide_stock_critique = document.querySelector("#etat-vide-stock-critique");
 
 export let plante_mod_id = null;
 
@@ -152,5 +155,54 @@ export function afficher_plantes(lists) {
         div1.append(div2, h2, p1, p2, div3, div4);
         article.append(img, div1);
         liste_plantes.append(article);
+    });
+}
+export function afficher_stock_critique(plantes){
+
+    const plantes_critiques = plantes.filter(plante => plante.quantity <= 5);
+
+    liste_stock_critique.textContent = "";
+    nombre_stock_critique.textContent = `${plantes_critiques.length} références`;
+
+    if (plantes_critiques.length === 0) {
+        table_stock_critique.classList.add("hidden");
+        etat_vide_stock_critique.classList.remove("hidden");
+        return;
+    }
+    table_stock_critique.classList.remove("hidden");
+    etat_vide_stock_critique.classList.add("hidden");
+
+    plantes_critiques.forEach(plante => {
+
+        const tr = document.createElement("tr");
+        tr.className = "border-b border-[#C4D7C5]";
+
+        const td1 = document.createElement("td");
+        td1.className = "p-3 font-semibold";
+        td1.textContent = plante.name;
+
+        const td2 = document.createElement("td");
+        td2.className = "p-3 text-[#487B65]";
+        td2.textContent = plante.category;
+
+        const td3 = document.createElement("td");
+        td3.className = "p-3 text-red-600 font-semibold";
+        td3.textContent = plante.quantity;
+
+        const td4 = document.createElement("td");
+        td4.className = "p-3";
+
+        const span = document.createElement("span");
+        span.className = "bg-red-100 text-red-600 rounded-full px-3 py-1 text-xs";
+
+        if(plante.quantity === 0) {
+            span.textContent = "Rupture de stock";
+        }else{
+            span.textContent = "Stock critique";
+        }
+        
+        td4.append(span);
+        tr.append(td1, td2, td3, td4);
+        liste_stock_critique.append(tr);
     });
 }

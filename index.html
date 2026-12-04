@@ -220,6 +220,45 @@
                 <p id="message-chargement-meteo" class="hidden text-[#487B65] text-sm mt-4">Chargement de la météo...</p>
             </div>
         </section>
+        <section class="mt-10">
+            <div class="flex items-center justify-between gap-3 mb-5">
+                <h2 class="text-2xl font-bold">Stock critique</h2>
+                <span id="nombre-stock-critique" class="bg-red-100 text-red-600 rounded-full px-3 py-1 text-sm">0 références</span>
+            </div>
+            <div class="bg-white rounded-xl p-6">
+                <div class="flex items-center gap-3 mb-5">
+                    <i class="fa-solid fa-triangle-exclamation text-red-600 text-2xl"></i>
+                    <div>
+                        <h3 class="font-semibold">Alerte de réapprovisionnement</h3>
+                        <p class="text-sm text-[#487B65]">Les plantes ayant un stock inférieur ou égal à 5 unités.</p>
+                    </div>
+                </div>
+                <div id="table-stock-critique" class="overflow-x-auto">
+                    <table class="w-full text-left whitespace-nowrap">
+                        <thead class="bg-[#F7F6F0]">
+                            <tr>
+                                <th scope="col" class="p-3">Plante</th>
+                                <th scope="col" class="p-3">Catégorie</th>
+                                <th scope="col" class="p-3">Stock</th>
+                                <th scope="col" class="p-3">Statut</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="liste-stock-critique"></tbody>
+                    </table>
+                </div>
+                <p id="etat-vide-stock-critique" class="hidden text-center text-[#487B65] py-6">
+                    <i class="fa-solid fa-circle-check mr-2"></i>
+                    Aucune plante en stock critique.
+                </p>
+                <div class="flex justify-end mt-5">
+                    <a href="inventaire.html" class="text-[#487B65] font-semibold">
+                        Voir l'inventaire
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="bg-[#244D3D] text-white p-6 md:px-8 lg:px-50 mt-3">
         <div class="flex flex-col md:flex-row justify-between items-center gap-4">

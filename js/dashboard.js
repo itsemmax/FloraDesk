@@ -1,5 +1,6 @@
 import { plantes } from "../data/state.js";
 import {chercher_ville, charger_meteo} from "./wheater.js";
+import {afficher_stock_critique} from "./cards.js";
 
 const ville = document.querySelector("#ville");
 const total_references = document.querySelector("#total-references");
@@ -194,3 +195,4 @@ ville.addEventListener("change",async()=>{
 })
 await afficher_meteo(ville.value);
 fill_kpis(plantes);
+afficher_stock_critique(plantes);
