@@ -17,7 +17,7 @@ const icon_meteo = document.querySelector("#icon-meteo");
 
 
 export function fill_kpis(plantes){
-    total_references.textContent = plantes.length;
+    total_references.textContent = plantes.filter(plante=> plante.quantity != 0).length;
 
     let total1 = plantes.reduce((total, plante) => {
         return total + plante.quantity;

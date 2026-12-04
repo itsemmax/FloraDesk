@@ -4,7 +4,7 @@ export async function chercher_ville(ville){
         throw new Error("Impossible de rechercher la ville.");
     }
     const data = await response.json();
-    if (!data.results){
+    if (!data.results || data.results.length === 0){
         throw new Error("Ville introuvable.");
     }
     return data.results[0];
