@@ -1,5 +1,5 @@
 export async function chercher_ville(ville){
-    const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(ville)}&language=fr&count=1&format=json`);
+    const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${ville}&language=fr&count=1&format=json`);
     if(!response.ok){
         throw new Error("Impossible de rechercher la ville.");
     }
