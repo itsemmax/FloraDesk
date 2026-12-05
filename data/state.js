@@ -1,4 +1,4 @@
-import { charger_plantes } from "../js/plants.js";
+import { charger_plantes } from "../src/plants.js";
 
 const message_chargement = document.querySelector("#message-chargement");
 const message_erreur = document.querySelector("#message-erreur");
