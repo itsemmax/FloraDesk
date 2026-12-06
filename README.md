@@ -9,7 +9,7 @@ Développée avec **JavaScript Vanilla ES6+** et **Tailwind CSS**, FloraDesk rep
 ## Liens du projet
 
 - [Dépôt GitHub](https://github.com/itsemmax/FloraDesk)
-- [Application déployée](floradesk-silk.vercel.app)
+- [Application déployée](https://floradesk-silk.vercel.app)
 - [Tableau Jira](https://youcode-events.atlassian.net/jira/software/projects/FLOR/list?jql=project+%3D+FLOR+ORDER+BY+cf%5B10019%5D+ASC)
 
 ## Aperçu de l'application
