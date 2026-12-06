@@ -1,4 +1,4 @@
-import { plantes ,ville_rech} from "../data/state.js";
+import { plantes} from "../data/state.js";
 import {chercher_ville, charger_meteo} from "./wheater.js";
 import {afficher_stock_critique} from "./cards.js";
 
