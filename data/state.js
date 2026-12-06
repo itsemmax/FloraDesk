@@ -5,7 +5,6 @@ const message_erreur = document.querySelector("#message-erreur");
 const ville = document.querySelector("#ville");
 
 export let plantes = [];
-export let ville_rech = null;
 try{
     if(localStorage.getItem("plantes")) {
         plantes = JSON.parse(localStorage.getItem("plantes"));
